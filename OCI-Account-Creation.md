@@ -97,7 +97,7 @@ Click on edit and fill all the details
 ![oci15](https://github.com/user-attachments/assets/68839844-261a-4843-8111-4edccb8c9170)
 
 
-
+Click on create.
 
 
 
