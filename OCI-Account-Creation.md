@@ -77,6 +77,28 @@ Click on edit and fill all the details
 
 ![0ci11](https://github.com/user-attachments/assets/e4b507a4-1539-4a60-8c39-ff4e43155d85)
 
+![YouTube Thumbnail (28)](https://github.com/user-attachments/assets/f6b1e740-b05c-4c03-9c77-367ec2f70a3f)
+
+![oc112](https://github.com/user-attachments/assets/8835ef14-4b3e-48e6-b66f-24b6629523c5)
+
+![oci 13](https://github.com/user-attachments/assets/4265ab09-eee2-42ac-bed3-d444cc149fcc)
+
+## Generating and using SSH Keys
+
+![oc114](https://github.com/user-attachments/assets/8afb5a64-b84d-4ee1-83f4-4093195a8039)
+
+![YouTube Thumbnail (29)](https://github.com/user-attachments/assets/e749b982-c114-4387-8e57-2f120b13f7fc)
+
+![YouTube Thumbnail (31)](https://github.com/user-attachments/assets/f5409998-0932-4e27-bbd7-1398f437a238)
+
+![oci14](https://github.com/user-attachments/assets/4761b381-0b77-4200-a28c-c280fc7b1372)
+
+
+![oci15](https://github.com/user-attachments/assets/68839844-261a-4843-8111-4edccb8c9170)
+
+
+
+
 
 
 
