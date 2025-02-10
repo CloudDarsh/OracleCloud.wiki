@@ -17,7 +17,8 @@ We have the public and private keys ,
 
 Using cat we can see the public key , open and save it.
 
-![image](https://github.com/user-attachments/assets/bfeddbf9-1897-49f2-a0b3-a7c09d27da83)
+![YouTube Thumbnail (34)](https://github.com/user-attachments/assets/b558853b-c4bf-4b11-a9f4-408713045fe0)
+
 
 @cloudshell:.ssh (ap-hyderabad-1)$ cat id_rsa.pub 
 ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCZJE9XQ3yKnl+wBEKU8rX094jQuzhM+jIUyBk/QeZyPMld+7+1GKDZ+4epXjW76Uc13+xL9zdUEM2KKQRJds5HMZ4ZoY/ucfvk1fbQTC3JobsLi1BJUXP0yzMqzhEbOzQumCxyM87/JaQPZnySTVtZC3fU3+JwvFDC+Wyu/ka01cvhA0lE5VVG+a4a/46g5rc+VaF3yLFP2QA6DfCJk7mHGiGuzpW0Dic2UW0I2swLiphGVs/ @3f583cf94c58
