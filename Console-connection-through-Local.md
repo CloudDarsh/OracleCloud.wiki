@@ -30,7 +30,8 @@ Go to the compute instance , scroll down --? Console Connection
 
 Now we have to paste the public key which we have created above and create a console connection.
 
-![image](https://github.com/user-attachments/assets/0e4f89a8-cfd6-40c0-9360-08f65df5fa2b)
+![YouTube Thumbnail (35)](https://github.com/user-attachments/assets/d06286bf-731a-4ad0-af38-0063a7b0fa38)
+
 
 Console connection created --> click on three dots and copy the serial console connection for linux.
 
