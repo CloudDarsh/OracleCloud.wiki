@@ -4,7 +4,7 @@
 
 ![image](https://github.com/user-attachments/assets/9711bc23-88c0-43c0-9c48-d5a8d06a51de)
 
-![image](https://github.com/user-attachments/assets/78626450-30c2-416d-89de-21b0f6c3214e)
+![YouTube Thumbnail (36)](https://github.com/user-attachments/assets/469b7059-13d5-44f0-886e-d75e206013fe)
 
 ![image](https://github.com/user-attachments/assets/b3c8ef7b-6173-48be-8bb8-ca0cf864347a)
 
