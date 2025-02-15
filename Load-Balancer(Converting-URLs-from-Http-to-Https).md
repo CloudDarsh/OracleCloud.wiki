@@ -102,8 +102,7 @@ Here in the DNS management portal we have to go inside DNS Management  Add Ne
 
 Here we have to copy and paste the Name and Point to values in Name and Value column and click on save.
 
-
-![YouTube Thumbnail (50)](https://github.com/user-attachments/assets/5d75fb06-d017-4043-906d-aea98d4c0b28)
+![YouTube Thumbnail (54)](https://github.com/user-attachments/assets/7ffe16a7-aa7a-4c2f-a347-b3180cc569cd)
 
 
 
