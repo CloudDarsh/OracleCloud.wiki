@@ -148,6 +148,41 @@ In the Certificate Resource  select Load balancer managed certificate  Add
 
 In this we have to give the name of the certificate(same as the domain name we gave while creating the private key) so that it will be easy to remember, and also we have to open the the certificate details, ca_bundle details in notepas and paste it here and and also the private key which we have copied in notepad.
 
+![image](https://github.com/user-attachments/assets/28dbd620-00d0-4071-9dd3-7fa10bd3b323)
+
+After adding all these details, click on add certificate and it will be added
+
+![image](https://github.com/user-attachments/assets/3b9ede9b-f45e-45b2-b1b0-050a84cebdc5)
+
+Now we have to go into Load balancer  Listeners  Edit Listener(from three dots)
+Change the protocol from HTTP  HTTPS
+Change to port from 80  443
+Certificate Resource  Load balancer managed certificate
+Select the certificate name  Save.
+
+![image](https://github.com/user-attachments/assets/3164edd6-1782-433b-a7d3-f3a8e2004d02)
+
+We can see that HTTPS protocol is added in the listener
+
+![image](https://github.com/user-attachments/assets/9927d5ac-9dc2-4030-bb25-bc5a564cccbc)
+
+Now the Load balancer listener will work on https URLs.
+Now when we try to open the load balancer URL from HTTPS,
+
+![image](https://github.com/user-attachments/assets/2936f22e-c3f5-4965-8c2d-6a10063e67ff)
+
+It is opening using HTTPS(this ‘not secure’ error is because we have used free certificate).
+# Converting the IP into URL(Mapping a name to our IP) 
+Now we have to convert our IP to a URL name.
+We have to go into the DNS management  Add New Record  Save  Yes.
+
+![YouTube Thumbnail (47)](https://github.com/user-attachments/assets/82431e03-f1bf-4f14-8db9-fa8de2d2d496)
+
+Now we can try to open the load balancer URL with the name URL,
+
+
+
+
 
 
 
