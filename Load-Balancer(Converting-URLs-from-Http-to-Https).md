@@ -105,11 +105,10 @@ After getting verified ,we can see the certificate and we have to download it
 
 Once the certificate is downloaded, we have to unzip it and certificate will be like this.
 
-![image](https://github.com/user-attachments/assets/52c88e44-5486-4d2a-af77-36887beb9101)
+![YouTube Thumbnail (51)](https://github.com/user-attachments/assets/9d65987e-6b58-467f-b5a1-30b54dc66443)
 
 In this certificate, we have a certificate path also which will show the hierarchy of certificate
 
-![image](https://github.com/user-attachments/assets/079b096e-bc33-4d17-8b04-f034d239f836)
 
 
 Here in the hierarchy from top to bottom, 
