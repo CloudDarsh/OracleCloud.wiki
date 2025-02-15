@@ -59,6 +59,103 @@ Select the validity of the certificate according the client’s requirement, cli
 
 In the next step we have to paste the CSR which we created,
 
+![image](https://github.com/user-attachments/assets/a54833d4-f901-43db-9318-993bf368c4a5)
+
+In the next step, we can select the free plan and click on next step
+
+![image](https://github.com/user-attachments/assets/643d154b-a263-44fb-8074-7aeaff49795b)
+
+In the next step we have to verify the domain, so we will select the DNS method to verify it.
+For this we have to make sure we have a domain account configured and we have purchased a domain.
+
+![YouTube Thumbnail (39)](https://github.com/user-attachments/assets/5953113c-00e5-4456-8df3-d47b5388e295)
+
+In this we have to follow the mentioned steps,
+
+![YouTube Thumbnail (40)](https://github.com/user-attachments/assets/8345053b-66e5-4440-90ae-ef9a9a12082e)
+
+Here in the DNS management portal we have to go inside DNS Management  Add New Record
+
+![YouTube Thumbnail (41)](https://github.com/user-attachments/assets/c3aa430b-4e30-4073-b101-fe4ea46abede)
+
+Here we have to copy and paste the Name and Point to values in Name and Value column and click on save.
+
+![image](https://github.com/user-attachments/assets/55fac4f8-db19-4420-8668-80377e0bd285)
+
+
+For double check, select yes option
+
+![YouTube Thumbnail (42)](https://github.com/user-attachments/assets/2392483e-fd3f-4b57-b5a9-818bcb6b6ee2)
+
+
+This will take around 24hrs to get updated, once it is added we have to go and verify it in the certification page.
+Here click on next step
+
+![YouTube Thumbnail (43)](https://github.com/user-attachments/assets/5105553a-3374-4fb2-a6c1-cda354b9522b)
+
+Now we have to click on verify domain
+
+![YouTube Thumbnail (45)](https://github.com/user-attachments/assets/d275473b-0c57-4092-84ea-622f8aaf7f64)
+
+After getting verified ,we can see the certificate and we have to download it
+
+![YouTube Thumbnail (46)](https://github.com/user-attachments/assets/20f2cffe-b655-46c5-8d9b-9977232b6b9f)
+
+Once the certificate is downloaded, we have to unzip it and certificate will be like this.
+
+![image](https://github.com/user-attachments/assets/52c88e44-5486-4d2a-af77-36887beb9101)
+
+In this certificate, we have a certificate path also which will show the hierarchy of certificate
+
+![image](https://github.com/user-attachments/assets/079b096e-bc33-4d17-8b04-f034d239f836)
+
+
+Here in the hierarchy from top to bottom, 
+1)	This is called the route certificate, it is basically a location where all the certificates are placed.
+2)	This is called the Intermediate certificate, it is basically the location from where our certificate is generated.
+3)	This is our URL certificate.
+Now we have got the certificate.
+
+
+Next step is we have to get that key which we generated in our server.
+# Converting the private key into pem format
+But the generated key is in jks format and cannot be directly converted into pem format –
+# Converting the private key from jks format to p12 format
+Run the command,
+Keytool -importkeystore -srckeystore keystore.jks -destkeystore keystore.p12 -srcstoretype jks -deststoretype pkcs12
+
+![image](https://github.com/user-attachments/assets/cf4b2d9b-9b6f-44ca-9a5a-febf7b4d825c)
+
+We can check and see the p12 format key will show in the directory
+
+![image](https://github.com/user-attachments/assets/5abe6bce-1289-4274-b67a-1463129fddda)
+
+# Converting the private key from p12 tp pem format
+Here we have to run this command,
+Openssl pkcs12 -nodes -in keystore.p12 -out keystore.pem
+And we can see the key is generated in pem format
+
+![image](https://github.com/user-attachments/assets/e871b2fb-8bf6-42f4-9144-cc9a13a84001)
+
+We can read the private key  cat keystore.pem 
+It will contain the private key as well as the certificate details as well.
+# Import the Certificate into Load Balancer
+First we have to open the certificate and ca_bundle in notepad and paste the private key also in a notepad for using ahead.
+Now we have to go inside the load balancer  certificates
+In the Certificate Resource  select Load balancer managed certificate  Add Certificate
+
+![image](https://github.com/user-attachments/assets/50b6d4a8-83bc-4a58-af3a-a4a54416f33e)
+
+In this we have to give the name of the certificate(same as the domain name we gave while creating the private key) so that it will be easy to remember, and also we have to open the the certificate details, ca_bundle details in notepas and paste it here and and also the private key which we have copied in notepad.
+
+
+
+
+
+
+
+
+
 
 
 
