@@ -12,14 +12,20 @@ yum install java
 # Generate a private key
 Make a directory for keytool – 
 
-```mkdir keytool```
+``` 
+mkdir keytool
+```
 
 Go inside the directory – 
-```cd keytool```
+```
+cd keytool
+```
 
 Inside this keytool directory, we have to run this command –
 
-```keytool -genkey -alias test -keyalg RSA -keysize 2048 -keystore keystore.jks```
+```
+keytool -genkey -alias test -keyalg RSA -keysize 2048 -keystore keystore.jks
+```
 
 And we have to give the below details, here alias should be unique for each URL
 
@@ -29,20 +35,26 @@ Here CN  Common Name and OU Organisation Unit
 
 Now we have to check the key generated so we have to run this command,
 
-```Keytool -list -keystore keystore.jks```
+```
+Keytool -list -keystore keystore.jks
+```
  
 ![image](https://github.com/user-attachments/assets/a6f7f7e0-e31f-4e70-9d25-844226a78e19)
 
 If we want more details of this file , then we can run the same command using verbose
 
+```
 Keytool -list -keystore keystore.jks -v
+```
 
 ![YouTube Thumbnail (38)](https://github.com/user-attachments/assets/9de2f9a0-8178-48db-b496-81f4c9a6ebe8)
 
 # Generate a CSR File
 Now the private key is generated, using this private key we will generate a CSR final file which we have to give to the certificate provider to get the certificate.
 We have to run this command,
-```Keytool -certreq -keyalg RSA -alias test -file certreq.csr -keystore keystore.jks``` 
+```
+Keytool -certreq -keyalg RSA -alias test -file certreq.csr -keystore keystore.jks
+``` 
 
 ![image](https://github.com/user-attachments/assets/87246bac-9ac4-45c1-a48b-14a05dee6330)
 
