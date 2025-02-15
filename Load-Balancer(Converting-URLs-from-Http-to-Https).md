@@ -81,7 +81,8 @@ Here in the DNS management portal we have to go inside DNS Management  Add Ne
 Here we have to copy and paste the Name and Point to values in Name and Value column and click on save.
 
 
-![YouTube Thumbnail (49)](https://github.com/user-attachments/assets/00966556-0399-42a8-92f7-1a1e7ea314df)
+![YouTube Thumbnail (50)](https://github.com/user-attachments/assets/5d75fb06-d017-4043-906d-aea98d4c0b28)
+
 
 
 For double check, select yes option
