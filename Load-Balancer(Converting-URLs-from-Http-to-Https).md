@@ -3,7 +3,9 @@ Here the tool which we use to generate the details for getting certificate is Ke
 
 First we have to install this tool –
 
-```yum install java```
+```
+yum install java
+```
 
 ![image](https://github.com/user-attachments/assets/84f9964a-fdd5-423b-a407-c0eeb493fbcc)
 
