@@ -47,12 +47,17 @@ While copying it to not copy the extra spaces, we can use Alt+Ctrl and select th
 ![image](https://github.com/user-attachments/assets/35ff4065-e70f-481a-844e-dae2fca58bcf)
 
 Creating a Certificate
+
 Now we have to go into the certificate provider website and login into the account,
+
 Note: Here we are using free certificate provider for testing purpose, in real we will use other certificate providers.
 
 ![image](https://github.com/user-attachments/assets/0bfce288-f37b-4652-ad8c-fe59f839466c)
+
 Here we have to enter the domain name, click on next step
-![image](https://github.com/user-attachments/assets/115388d7-16c5-4881-b693-a345f6fabe3f)
+
+![YouTube Thumbnail (53)](https://github.com/user-attachments/assets/8eee597a-a79f-47ad-978b-52e1ab8c3629)
+
 
 Select the validity of the certificate according the client’s requirement, click on next step
 ![image](https://github.com/user-attachments/assets/619ba952-1816-4d33-8903-2f453f53008f)
