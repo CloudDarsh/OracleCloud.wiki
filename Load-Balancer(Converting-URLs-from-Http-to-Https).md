@@ -144,7 +144,9 @@ Next step is we have to get that key which we generated in our server.
 But the generated key is in jks format and cannot be directly converted into pem format –
 # Converting the private key from jks format to p12 format
 Run the command,
-Keytool -importkeystore -srckeystore keystore.jks -destkeystore keystore.p12 -srcstoretype jks -deststoretype pkcs12
+```
+keytool -importkeystore -srckeystore keystore.jks -destkeystore keystore.p12 -srcstoretype jks -deststoretype pkcs12
+```
 
 ![image](https://github.com/user-attachments/assets/cf4b2d9b-9b6f-44ca-9a5a-febf7b4d825c)
 
@@ -154,7 +156,9 @@ We can check and see the p12 format key will show in the directory
 
 # Converting the private key from p12 tp pem format
 Here we have to run this command,
-Openssl pkcs12 -nodes -in keystore.p12 -out keystore.pem
+```
+openssl pkcs12 -nodes -in keystore.p12 -out keystore.pem
+```
 And we can see the key is generated in pem format
 
 ![image](https://github.com/user-attachments/assets/e871b2fb-8bf6-42f4-9144-cc9a13a84001)
