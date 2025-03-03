@@ -32,7 +32,7 @@ The SAML page will open, Here we have to upload the metadata file which we downl
 
 After adding , we can see all the details will be filled but the sign on URL is not filled
 
-![image](https://github.com/user-attachments/assets/7e1bd859-4c66-4499-a8ab-e3a13df73633)
+![YouTube Thumbnail (18)](https://github.com/user-attachments/assets/4f8cdadc-1c33-4a12-a6b7-460097174f1e)
 
 Now we have to copy the Identifier URL till 443 and paste the same in sign on URL and add ‘/ui/v1/myconsole’ in the last of the URL and click on save.
 
