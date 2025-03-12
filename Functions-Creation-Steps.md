@@ -49,7 +49,8 @@ It configures the fn project context with the ocid of the compartment for reposi
 
 $ fn update context oracle.image-compartment-id <ocid_of_cpompartment_id>
 
-![3sep 6step (1)](https://github.com/user-attachments/assets/ec783195-c858-44ec-b7b7-5748433327d7)
+![YouTube Thumbnail (40)](https://github.com/user-attachments/assets/008ede5f-4887-4b9d-bcd4-5015ad8b8a1d)
+
 
 If you don’t give this details it will try to push into root compartment
 
@@ -58,13 +59,15 @@ If you don’t give this details it will try to push into root compartment
 $ docker login -u ‘xxxx/xyz@xxx.com' fra.ocir.io
 Password: [PASS THE AUTH TOKEN GENERATED IN STEP7]
 
-![3sep 8 1step](https://github.com/user-attachments/assets/2d252e57-068c-46ce-8c3d-60eb72ed9dbf)
+
+![YouTube Thumbnail (41)](https://github.com/user-attachments/assets/cc7a3d63-4ee6-4791-827c-f8435abdd78b)
 
 ## Step9: Generate a 'hello-world' boilerplate function
 
 $ fn init --runtime java hello-java
 
-![dn edit 9](https://github.com/user-attachments/assets/5d0cfcd0-974e-4a42-b283-37c8cac4fbe1)
+![YouTube Thumbnail (42)](https://github.com/user-attachments/assets/440a642b-7ec9-4e52-b839-a364a3f03639)
+
 
 ## Step 10: Deploy your function
 
@@ -78,9 +81,10 @@ Let’s Deploy the function.
 
 $ fn -v deploy --app Helloworld-app
 
-![dn edit 10](https://github.com/user-attachments/assets/33a1573a-9fe6-49ad-827f-5d562fdd4acc)
+![YouTube Thumbnail (43)](https://github.com/user-attachments/assets/f5cf6b89-066c-4a43-b028-93a5bda2117c)
 
-![image](https://github.com/user-attachments/assets/9e0490f3-3192-4997-a942-9cfe241c9337)
+![YouTube Thumbnail (44)](https://github.com/user-attachments/assets/fb1e2246-5a39-4ab3-83af-ddd4e6052d20)
+
 
 ![image](https://github.com/user-attachments/assets/a42900d0-0a26-4555-a4ec-d4faddb98ba8)
 
@@ -92,4 +96,4 @@ Hello, world!
 $ echo -n 'xyz' | fn invoke Helloworld-app hello-java
 Hello, xzy!
 
-![3rd sep re (1)](https://github.com/user-attachments/assets/4b89184a-3461-4c8f-98f6-81c91b8c74f6)
+![YouTube Thumbnail (45)](https://github.com/user-attachments/assets/93652a14-9a9c-486b-9c44-bb11dbd8d773)
