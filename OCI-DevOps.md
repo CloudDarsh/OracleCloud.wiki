@@ -14,3 +14,13 @@ ssh-keygen -f ~/.ssh/id-rsa.pub -e -m pkc8
 
 # Create api key from the pem format of public key
 
+
+# create a config file in .ssh folder and update below configuration
+```
+Host devops.scmservice.*.oci.oraclecloud.com
+User upskillincloud@gmail.com@upskilloci
+IdentityFile <PathToYourSSHPrivateKey>
+```
+
+
+
