@@ -9,7 +9,7 @@ ssh-keygen -t rsa -f $HOME/.ssh/id-rsa -C 'upskillcloud@gmail.com'
 ```
 
 ```
-ssh-keygen -f ~/.ssh/id-rsa.pub -e -m pkc8
+ssh-keygen -f ~/.ssh/id-rsa.pub -e -m pkcs8
 ```
 
 # Create api key from the pem format of public key
