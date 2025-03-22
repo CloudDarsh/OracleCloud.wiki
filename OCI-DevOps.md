@@ -22,5 +22,10 @@ User upskillincloud@gmail.com@upskilloci
 IdentityFile <PathToYourSSHPrivateKey>
 ```
 
+# validate git config
 
+```
+git config user.email "abc@def.com"
+git config user.name "bac def"
+```
 
