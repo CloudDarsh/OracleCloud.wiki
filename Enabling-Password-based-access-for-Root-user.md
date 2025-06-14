@@ -97,6 +97,8 @@ Now, Run vi 50-cloud-init.conf
 
 Search for password authentication and change it to yes, using Insert Button.
 
+![image](https://github.com/user-attachments/assets/7d8faa4f-5a12-45f2-95e3-cccc072624e5)
+
 ![image](https://github.com/user-attachments/assets/deb8a3c8-42a5-450e-ac26-e4df4a172124)
 
 To save the file
